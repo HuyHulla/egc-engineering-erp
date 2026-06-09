@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    branches: [develop]
+
+jobs:
+  validate-repo:
+    name: Validate repository scaffold
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required folders
+        run: |
+          test -d docs
+          test -d backend
+          test -d frontend
+          test -d database
+          test -d deployment
+      - name: Placeholder backend build
+        run: echo "Backend build/test command will be added after tech stack is selected."
+      - name: Placeholder frontend build
+        run: echo "Frontend build/lint command will be added after tech stack is selected."

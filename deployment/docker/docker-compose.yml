@@ -1,0 +1,7 @@
+# Placeholder docker-compose file.
+# Update after technology stack is selected.
+
+services:
+  placeholder:
+    image: alpine:latest
+    command: ["echo", "EGC Engineering ERP deployment placeholder"]
